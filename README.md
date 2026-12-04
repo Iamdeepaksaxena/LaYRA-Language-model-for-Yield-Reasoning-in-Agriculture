@@ -15,7 +15,7 @@
 🌾 LaYRA: Language Model for Yield Reasoning in Agriculture
   
 > **A TinyLlama-based Agriculture Large Language Model specialized for agricultural reasoning and question answering.**
-<img src="docs/Architecture.png" width="95%">
+<img src="assets/Architecture.png" width="95%">
 </div>
 
 ---
@@ -47,7 +47,7 @@ The model specializes in agricultural reasoning and question answering by learni
 
 # ⚙ Training Pipeline
 <div align="center">
-<img src="docs/LaYRA_Training_Pipeline.png" width="100%">
+<img src="assets/LaYRA_Training_Pipeline.png" width="100%">
   <br>
 </div>
 
@@ -61,7 +61,7 @@ The model specializes in agricultural reasoning and question answering by learni
 
 # 🔄 Model Workflow
 <div align="center">
-<img src="docs/Model_Workflow.png" width="100%">
+<img src="assets/Model_Workflow.png" width="100%">
 </div>
 The workflow begins with an agricultural query, followed by prompt processing, tokenization, agriculture-specific reasoning using LaYRA, and natural language response generation.
 ---
@@ -81,19 +81,17 @@ LaYRA/
 │   ├── dataset_description.md
 │   └── dataset_sources.md
 │
-├── docs/
+├── assets/
 │   ├── Architecture.png
 │   ├── LaYRA_Training_Pipeline.png
-│   └── Model_Workflow.png
+│   ├── Model_Workflow.png
+│   ├── ROUGE_and_BERT_F1_Score.png
+│   └── ROUGE_Score_Comparison.png
 │
 ├── metrics/
 │   ├── Agriculture_DAPT_SFT_DPO_Evaluation_Metrics.csv
 │   ├── agriculture_llm_evaluation_and_response_generation_sample_500.csv
 │   └── evaluation_summary.md
-│
-├── visualizations/
-│   ├── ROUGE_and_BERT_F1_Score.png
-│   └── ROUGE_Score_Comparison.png
 │
 ├── examples/
 │   ├── sample_questions.md
@@ -175,10 +173,10 @@ The results demonstrate substantial improvements in semantic understanding after
 ## 📈 Evaluation Visualizations
 
 <div align="center">
-<img src="visualizations/ROUGE and BERT_F1 Score.png" width="90%">
+<img src="assets/ROUGE_and_BERT_F1_Score.png" width="90%">
 <br><hr><br>
   
-<img src="visualizations/ROUGE_Score_Comparison.png" width="90%">
+<img src="assets/ROUGE_Score_Comparison.png" width="90%">
 </div>
 
 # 📒 Project Notebooks
